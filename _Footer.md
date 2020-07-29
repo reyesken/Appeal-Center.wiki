@@ -1,1 +1,1 @@
-https://discord.gg/ErEVNbP
+[Discord | Appeal Server](https://discord.gg/ErEVNbP)
