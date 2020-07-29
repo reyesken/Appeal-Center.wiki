@@ -1,1 +1,1 @@
-**i About The Appeal Server**
+**[i About The Appeal Server](https://github.com/reyesken/Milk-N-Cookies-Appeal-Center/wiki/About-the-Appeal-Server)**
